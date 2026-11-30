@@ -1,5 +1,5 @@
 
-# Hi, I'm Adarsh Baby 👋
+# Hi, I'm Adarsh
 
 ### Computer Science Student at the University of Illinois Chicago
 
