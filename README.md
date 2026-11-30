@@ -18,4 +18,4 @@ An Arduino-based parking management system that monitors available parking space
 ### [Three Card Poker Game](REPLACE_WITH_PROJECT_LINK)
 A JavaFX desktop application featuring interactive poker gameplay, hand evaluation, betting, and graphical animations.
 
-Thank you for visiting my portfolio! Feel free to explore my projects and learn more about my work.
+
