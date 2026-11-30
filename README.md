@@ -1,28 +1,21 @@
-
-# Hi, I'm Adarsh
-
-### Computer Science Student at the University of Illinois Chicago
+# Hi, I'm Adarsh!
 
 ## About Me
-I'm a Computer Science student at UIC with an interest in software engineering and building practical applications. I enjoy working on projects that challenge my problem-solving skills and help me gain experience with new technologies.
+
+I'm a Computer Science student at the University of Illinois Chicago with an interest in software development and embedded systems. I enjoy working on projects that allow me to apply what I've learned in class to practical problems. Through my projects, I've gained experience developing graphical user interfaces, programming microcontrollers, debugging software, and working with other developers. My goal is to continue improving my technical skills and pursue a career in software engineering.
 
 ## Technical Skills
-- **Languages:** Java, Python, C, C++, SQL
-- **Tools:** Git, GitHub, VS Code, Maven, Linux, Arduino IDE
-- **Technologies:** JavaFX, FXML, Git, REST APIs
+
+- Programming Languages: Java, C++, Python
+- Software Development: JavaFX, Maven, JUnit
+- Embedded Systems: Arduino, I2C Communication
 
 ## Featured Projects
-### Weather Information Dashboard
-A JavaFX application that retrieves weather data for multiple cities using the Open-Meteo API. It includes both programmatic and FXML-based user interfaces.
 
-### Arduino Embedded Systems Projects
-A collection of microcontroller projects involving sensors, LCD displays, LEDs, and serial communication.
+### [Automated Parking Lot Management System](REPLACE_WITH_PROJECT_LINK)
+An Arduino-based parking management system that monitors available parking spaces and controls vehicle access through automated gates.
 
-## Currently Learning
-- Software design and development
-- Algorithms and data structures
-- Building maintainable applications
+### [Three Card Poker Game](REPLACE_WITH_PROJECT_LINK)
+A JavaFX desktop application featuring interactive poker gameplay, hand evaluation, betting, and graphical animations.
 
-## Connect With Me
-- LinkedIn: https://www.linkedin.com/in/adarshbabyy/
-  
+Thank you for visiting my portfolio! Feel free to explore my projects and learn more about my work.
