@@ -12,10 +12,10 @@ I'm a Computer Science student at the University of Illinois Chicago with an int
 
 ## Featured Projects
 
-### [Automated Parking Lot Management System](REPLACE_WITH_PROJECT_LINK)
+### [Automated Parking Lot Management System](https://github.com/adarshbaby25/Automated-Parking-Lot-System)
 An Arduino-based parking management system that monitors available parking spaces and controls vehicle access through automated gates.
 
-### [Three Card Poker Game](REPLACE_WITH_PROJECT_LINK)
+### [Three Card Poker Game](https://github.com/adarshbaby25/Three-Card-Poker)
 A JavaFX desktop application featuring interactive poker gameplay, hand evaluation, betting, and graphical animations.
 
 
